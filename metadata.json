@@ -1,0 +1,6 @@
+{
+  "name": "İKRA GRAFİK REKLAM",
+  "description": "İkra Grafik Reklam - Tabela, Baskı, Matbaa ve Açıkhava Reklam Sipariş ve Takip Uygulaması",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
